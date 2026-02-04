@@ -1,0 +1,285 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 15px 50px;  /* top-bottom   left-right */
+  background-color: beige;
+
+}
+
+.navbar-left {
+  font-size: 16px;
+  color: #555;
+}
+
+.name-highlight {
+  font-weight: bold;
+  color: #000; 
+}
+
+.name-highlight2 {
+  font-weight: bold;
+  font-size: x-large;
+  color: #000; 
+  position:absolute;
+  top :59%;
+  left :21%;
+}
+
+.txt {
+  font-weight: italic;
+  font-size: small;
+  color: #2b2a2a; 
+  position:absolute;
+  top :65%;
+  left :9%;
+}
+
+
+.navbar-right {
+  list-style: none;
+  display: flex;
+  gap: 30px; 
+}
+
+.navbar-right li a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.navbar-right li a:hover {
+  color: #007bff; 
+}
+
+
+.useless-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40%;
+  height: 80%;
+  background-color: beige;
+  position: absolute;  
+  top: 15%;          
+  left: 17%;    
+  border-radius: 20px;
+  border-color: rgb(135, 135, 132);  
+  border-width: 1px; 
+  border-style:ridge; 
+}
+
+
+.useless-box2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40%;
+  height: 80%;
+  background-color: rgb(237, 237, 196);
+  position: absolute;  
+  top: 15%;          
+  left: 45%;       
+  border-radius: 20px; 
+}
+
+img#profile-pic {
+  width: 35%;
+  height: 35%;
+  border-radius: 50%;
+  border: 3px solid rgb(135, 135, 132);
+  position: absolute;
+  top:18%;
+  left:18%
+}
+
+.box-footer {
+  position: absolute;
+  top: 92%;
+  width: 100%;
+  height: 8%;
+  background-color: rgb(216, 216, 171);
+  border-radius: 20px;
+}
+
+.icons i {
+  font-size: 30px; 
+  color: black; 
+  margin: 10px;  
+  cursor: pointer;
+  padding-left: 18%;
+}
+
+.icons i:hover {
+  color: #555; 
+}
+
+
+.cv-content {
+  width: 80%;
+  height: 85%;
+  overflow-y: auto;   /* scroll if content is long */
+  color: #2b2a2a;
+}
+
+.cv-content h2 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  margin-top: 15px;
+}
+
+.cv-content p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.cv-content ul {
+  padding-left: 20px;
+  font-size: 14px;
+}
+
+.cv-content li {
+  margin-bottom: 6px;
+}
+
+
+.mode-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  color: #000;
+
+  cursor: pointer;
+}
+
+
+.mode-toggle {
+    position: relative;
+    display: inline-block;
+}
+
+.mode-menu {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9; 
+    min-width: 100px;
+    z-index: 1;
+    list-style: none;
+    padding: 10px;
+    
+    cursor: pointer;
+}
+
+.mode-toggle:hover .mode-menu {
+    display: block;
+}
+
+.mode-menu li {
+    padding: 8px 12px;
+    color: black;
+}
+
+.mode-menu li:hover {
+    background-color: #ddd;
+}
+
+
+.content-spacer {
+  height: 95%; 
+  width: 100%;
+  position: relative;
+}
+
+body {
+  position: relative;
+  min-height: 100vh;
+}
+
+#the-end {
+  position: relative;
+  width: 100%;
+  top : 810px;
+  background-color: beige;
+  border-top: 2px solid rgb(212, 212, 174);
+  padding: 30px 0;
+  text-align: center;
+  margin-top: 0;
+}
+
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-content h3 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #000;
+  font-weight: 600;
+}
+
+.footer-subtitle {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 40px;
+  font-style: italic;
+}
+
+.contact-info {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.footer-copyright {
+  font-size: 13px;
+  color: #666;
+  margin: 0;
+}
+
+/* ANIMATIONSSSS */
+.useless-box, .useless-box2 {
+  animation: fadeIn 2s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+img#profile-pic {
+  animation: zoomIn 2s ease-out;
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
